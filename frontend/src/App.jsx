@@ -339,7 +339,7 @@ function App() {
   }
 
   return (
-    <div className="app-shell">
+    <div className="app-shell min-h-screen w-full">
       <aside className="sidebar">
         <div className="brand"><Ticket size={26}/> MOMENT</div>
         <div className="side-label">MENU</div>
@@ -373,7 +373,7 @@ function App() {
         </div>
       </aside>
 
-      <main className="main-content">
+      <main className="main-content min-w-0 flex-1">
         <header className="topbar">
           <div>
             <span className="eyebrow">EVENT BOOKING PLATFORM</span>
