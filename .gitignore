@@ -16,3 +16,9 @@ __pycache__/
 # Frontend
 node_modules/
 dist/
+# Environment files
+.env.*
+
+# Coverage files
+.coverage
+htmlcov/
